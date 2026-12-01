@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nova is a modern, responsive landing page template built with HTML, CSS and vanilla JavaScript.">
+  <title>Nova — Build better products, faster</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top">Nova<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a class="btn btn-small" href="#cta">Get started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">New — version 2.0</p>
+        <h1>Build better products, <em>faster.</em></h1>
+        <p class="lede">
+          Nova gives small teams a calm, focused workspace to plan work, ship
+          updates and keep everyone moving in the same direction.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#cta">Start for free</a>
+          <a class="btn btn-ghost" href="#features">See features</a>
+        </div>
+        <p class="fine-print">No credit card required · Cancel anytime</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card">
+          <div class="visual-top">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="visual-title">Sprint overview</span>
+          </div>
+          <div class="visual-metric">
+            <span class="metric-label">Completion</span>
+            <strong class="metric-value">72%</strong>
+          </div>
+          <div class="visual-bars">
+            <div class="visual-bar" style="--w: 72%"></div>
+            <div class="visual-bar" style="--w: 54%"></div>
+            <div class="visual-bar" style="--w: 86%"></div>
+            <div class="visual-bar" style="--w: 63%"></div>
+          </div>
+        </div>
+        <div class="floating-card">
+          <span class="pulse"></span>
+          <div>
+            <strong>+38%</strong>
+            <small>ship speed this week</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Features</p>
+        <h2>Everything you need. Nothing you don't.</h2>
+      </div>
+      <ul class="features-grid">
+        <li class="reveal">
+          <h3>Fast by default</h3>
+          <p>A lightweight workspace that opens instantly and keeps out of your way.</p>
+        </li>
+        <li class="reveal">
+          <h3>Clear priorities</h3>
+          <p>One shared view of what matters this week, ranked by real impact.</p>
+        </li>
+        <li class="reveal">
+          <h3>Built for teams</h3>
+          <p>Comments, mentions and updates that stay attached to the work itself.</p>
+        </li>
+        <li class="reveal">
+          <h3>Useful reports</h3>
+          <p>Simple summaries that show progress without endless dashboards.</p>
+        </li>
+        <li class="reveal">
+          <h3>Work anywhere</h3>
+          <p>A responsive interface that feels the same on desktop, tablet and phone.</p>
+        </li>
+        <li class="reveal">
+          <h3>Clean integration</h3>
+          <p>Connect the tools you already use and keep a single source of truth.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="workflow" class="section container">
+      <div class="split">
+        <div class="reveal">
+          <p class="eyebrow">Workflow</p>
+          <h2>A workflow that stays out of your way</h2>
+          <ol class="steps">
+            <li><strong>Capture</strong> — collect ideas and requests in one inbox.</li>
+            <li><strong>Shape</strong> — turn the best ones into clear, scoped tasks.</li>
+            <li><strong>Ship</strong> — move work forward and celebrate when it lands.</li>
+          </ol>
+        </div>
+        <div class="art-panel reveal" aria-hidden="true">
+          <div class="art-row">
+            <span class="art-chip">Design</span>
+            <span class="art-chip muted">Copy</span>
+            <span class="art-chip muted">Review</span>
+          </div>
+          <div class="art-columns">
+            <div class="art-col">
+              <span class="art-card tall"></span>
+              <span class="art-card"></span>
+            </div>
+            <div class="art-col">
+              <span class="art-card"></span>
+              <span class="art-card tall"></span>
+            </div>
+            <div class="art-col">
+              <span class="art-card"></span>
+              <span class="art-card"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple pricing, no surprises</h2>
+      </div>
+      <div class="pricing-card reveal">
+        <p class="plan">Pro</p>
+        <p class="price"><span>$12</span> / month</p>
+        <ul class="plan-features">
+          <li>Unlimited projects</li>
+          <li>Up to 10 teammates</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn" href="#cta">Start free trial</a>
+      </div>
+    </section>
+
+    <section id="cta" class="section container">
+      <div class="cta reveal">
+        <h2>Ready when you are</h2>
+        <p>Set up your workspace in under two minutes.</p>
+        <a class="btn" href="#top">Start for free</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Nova. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

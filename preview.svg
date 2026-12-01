@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Preview of the Nova landing page">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c8cff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9db1ff"/>
+      <stop offset="0.55" stop-color="#c3a6ff"/>
+      <stop offset="1" stop-color="#7ef0d4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#6c8cff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#6c8cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a2130"/>
+      <stop offset="1" stop-color="#121722"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6c8cff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0b0e14"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <text x="80" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#e8ecf4">Nova<tspan fill="#6c8cff">.</tspan></text>
+  <text x="700" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9aa4bb">Features</text>
+  <text x="800" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9aa4bb">Workflow</text>
+  <text x="900" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9aa4bb">Pricing</text>
+  <rect x="1020" y="44" width="180" height="42" rx="21" fill="url(#accent)"/>
+  <text x="1110" y="71" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Get started</text>
+
+  <rect x="80" y="140" width="150" height="34" rx="17" fill="#141a29" stroke="#2a3350"/>
+  <text x="155" y="163" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#aebcff" text-anchor="middle" letter-spacing="1">NEW — VERSION 2.0</text>
+
+  <text x="80" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#e8ecf4" letter-spacing="-2">Build better products,</text>
+  <text x="80" y="330" font-family="Georgia, serif" font-size="68" font-style="italic" font-weight="700" fill="url(#headline)">faster.</text>
+
+  <text x="82" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#9aa4bb">Nova gives small teams a calm, focused workspace to plan</text>
+  <text x="82" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#9aa4bb">work, ship updates and keep everyone moving together.</text>
+
+  <rect x="80" y="450" width="176" height="52" rx="26" fill="url(#accent)"/>
+  <text x="168" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">Start for free</text>
+  <rect x="272" y="450" width="168" height="52" rx="26" fill="none" stroke="#39415a"/>
+  <text x="356" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#e8ecf4" text-anchor="middle">See features</text>
+  <text x="82" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8b95ad">No credit card required · Cancel anytime</text>
+
+  <rect x="740" y="150" width="460" height="330" rx="24" fill="url(#card)" stroke="#2a3145"/>
+  <circle cx="772" cy="182" r="5" fill="#ff7a85"/>
+  <circle cx="790" cy="182" r="5" fill="#ffd479"/>
+  <circle cx="808" cy="182" r="5" fill="#63e6be"/>
+  <text x="830" y="187" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9aa4bb">Sprint overview</text>
+  <text x="770" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9aa4bb">Completion</text>
+  <text x="1160" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#e8ecf4" text-anchor="end">72%</text>
+  <rect x="770" y="290" width="400" height="13" rx="6.5" fill="#20283a"/>
+  <rect x="770" y="290" width="290" height="13" rx="6.5" fill="url(#bar)"/>
+  <rect x="770" y="326" width="400" height="13" rx="6.5" fill="#20283a"/>
+  <rect x="770" y="326" width="216" height="13" rx="6.5" fill="url(#bar)" opacity="0.85"/>
+  <rect x="770" y="362" width="400" height="13" rx="6.5" fill="#20283a"/>
+  <rect x="770" y="362" width="344" height="13" rx="6.5" fill="url(#bar)" opacity="0.7"/>
+  <rect x="770" y="398" width="400" height="13" rx="6.5" fill="#20283a"/>
+  <rect x="770" y="398" width="252" height="13" rx="6.5" fill="url(#bar)" opacity="0.55"/>
+
+  <rect x="700" y="498" width="238" height="74" rx="18" fill="#11151f" stroke="#2a3145"/>
+  <circle cx="736" cy="535" r="7" fill="#38d9a9"/>
+  <text x="760" y="532" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#e8ecf4">+38%</text>
+  <text x="760" y="554" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa4bb">ship speed this week</text>
+</svg>
